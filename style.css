@@ -1,0 +1,118 @@
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid grey;
+    height: 40px;
+}
+
+td {
+    text-align: center;
+}
+
+.active {
+    background-color: green;
+    color: white;
+    font-size: 18px;
+}
+
+.inactive {
+    background-color: red;
+    color: white;
+        font-size: 18px;
+}
+
+.delete {
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.edit {
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin: 10px;
+    border-radius: 10px;
+}
+.chec{
+    width: 15px;
+    height: 15px;
+}
+.div1{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+    .select{
+        width: 150px;
+        font-size: 18px;
+        height: 40px;
+        border-radius: 5px;
+    }
+    .search{
+        width: 200px;
+        height: 40px;
+        border: 2px solid black;
+        outline: none;
+        font-size: 18px;
+        border-radius: 5px;
+        padding-left: 20px;
+    }
+    .add{
+        background-color: green;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+}
+
+
+.modaladd, .modaledit{
+    width: 400px;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(207, 207, 207);
+    input{
+        width: 90%;
+        height: 40px;
+        margin-left: 15px;
+        margin-top: 20px;
+        border: 2px solid black;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+    select{
+        width: 92%;
+        margin-left: 15px;
+        height: 40px;
+           margin-top: 20px;
+        border: 2px solid black;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+    button{
+        width: 90%;
+         width: 92%;
+        margin-left: 15px;
+        height: 40px;
+           margin-top: 20px;
+        border-radius: 5px;
+        font-size: 18px;
+        color: white;
+        background-color: green;
+        outline: none;
+        border: none;
+    }
+    .closes{
+        background-color: red;
+    }
+}
